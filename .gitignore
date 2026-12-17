@@ -1,0 +1,4 @@
+# never commit wallets or transcript bundles
+*keypair*.json
+wallet.json
+transcripts*.tar.gz
